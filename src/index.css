@@ -1,0 +1,13 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base {
+  * { scrollbar-width: thin; scrollbar-color: #ffffff10 transparent; }
+  body { background: #0a0a0f; }
+}
+@layer components {
+  .card { @apply rounded-2xl border border-white/[0.06] bg-white/[0.02] backdrop-blur-xl; }
+  .input { @apply w-full bg-white/[0.03] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm placeholder:text-gray-600 focus:outline-none focus:border-accent-purple/50 focus:bg-white/[0.06] transition-all duration-300; }
+  .btn { @apply px-5 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 active:scale-95 disabled:opacity-40; }
+  .btn-primary { @apply btn bg-gradient-to-r from-accent-purple to-accent-cyan text-white hover:opacity-90; }
+  .btn-outline { @apply btn border border-white/10 text-white hover:bg-white/[0.04]; }
+  .badge { @apply text-xs px-2.5 py-1 rounded-full font-medium; }
+}
